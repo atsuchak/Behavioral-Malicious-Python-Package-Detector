@@ -1,0 +1,16 @@
+{
+  "name": "unslop",
+  "displayName": "Unslop",
+  "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character.",
+  "author": {
+    "name": "Damir Sokolovsky",
+    "url": "https://github.com/heydamir"
+  },
+  "homepage": "https://github.com/heydamir/unslop",
+  "repository": "https://github.com/heydamir/unslop",
+  "suggestedPrompts": [
+    "Audit this Streamlit UI for AI slop and propose a clean design direction",
+    "Unslop the dashboard layout, spacing, color palette, and typography",
+    "Remove emoji clutter and replace decorative badges with quiet text"
+  ]
+}
